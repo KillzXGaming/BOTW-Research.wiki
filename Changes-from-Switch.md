@@ -1,0 +1,8 @@
+Changes
+- Textures use the new BNTX file format (Container for textures). These are usually an embedded file in a bfres.
+- Tex2 no longer used. Combined into one bfres
+- Bfres has significant changes with different data types, some parts restructured, memory pool, relocation table, render state and FTEX section removed, and all mat anims in one section (FMAA). 
+
+
+Tools
+- [Smash Forge](https://github.com/KillzXGaming/Smash-Forge). Can preview bfres and bntx files from Switch. 
