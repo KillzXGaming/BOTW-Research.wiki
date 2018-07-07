@@ -6,3 +6,5 @@ Changes
 
 Tools
 - [Smash Forge](https://github.com/KillzXGaming/Smash-Forge). Can preview bfres and bntx files from Switch. 
+- [BNTX Editor](https://github.com/aboood40091/BNTX-Editor). Can preview and edit bntx textures.
+- [BFRES_Vertex.py](https://gamebanana.com/tools/6402). Can inject model edits
